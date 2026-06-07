@@ -4,7 +4,7 @@ done
 
 +++++ DC1 +++++
 +++ ./-diagnostics-2026_06_07_07_53_42_UTC/nodes/10.1.2.1/nodetool/cfstats +++
-keyspace: mykeyspace    table: my_table        live: 2 768 120 345        total: 2768120345        -> circa 3.3GB of data per node (both tables)
+keyspace: mykeyspace    table: my_table        live: 2 768 120 345        total: 2768120345
 keyspace: mykeyspace    table: my_table_2 live:   515 981 032         total: 515981032
 +++ ./-diagnostics-2026_06_07_07_53_42_UTC/nodes/10.1.2.2/nodetool/cfstats +++
 keyspace: mykeyspace    table: my_table        live: 2 820 956 127        total: 2820956127
@@ -19,13 +19,13 @@ done
 
 +++++ DC2 +++++
 +++ ./-diagnostics-2026_06_07_07_53_42_UTC/nodes/10.1.3.1/nodetool/cfstats +++
-keyspace: mykeyspace    table: my_table        live: 3 517 786 996        total: 3517786996            --> Correct node density (outlier)
+keyspace: mykeyspace    table: my_table        live: 3 517 786 996        total: 3517786996
 keyspace: mykeyspace    table: my_table_2 live:   376 563 910         total: 376563910
 +++ ./-diagnostics-2026_06_07_07_53_42_UTC/nodes/10.1.3.2/nodetool/cfstats +++
 keyspace: mykeyspace    table: my_table        live: 6 863 688 931        total: 6863688931            --> Doubled data? Double rebuild without reset possibly?
 keyspace: mykeyspace    table: my_table_2 live:   400 982 024         total: 400982024
 +++ ./-diagnostics-2026_06_07_07_53_42_UTC/nodes/10.1.3.3/nodetool/cfstats +++
-keyspace: mykeyspace    table: my_table        live: 6 849 321 961        total: 6849321961
+keyspace: mykeyspace    table: my_table        live: 6 849 321 961        total: 6849321961            --> Doubled data? Double rebuild without reset possibly?
 keyspace: mykeyspace    table: my_table_2 live:   364 363 625         total: 364363625
 
 
@@ -36,7 +36,7 @@ done
 
 +++++ DC1 +++++
 +++ ./-diagnostics-2026_06_07_07_53_42_UTC/nodes/10.1.2.1/nodetool/cfstats +++
-keyspace: OpsCenter     table: rollups300       live: 1 077 989 365        total: 1077989365        -> 3GB total for each nodes
+keyspace: OpsCenter     table: rollups300       live: 1 077 989 365        total: 1077989365
 keyspace: OpsCenter     table: rollups60        live: 1 320 528 154        total: 1320528154
 keyspace: OpsCenter     table: rollups7200      live:   690 425 277        total: 690425277
 keyspace: OpsCenter     table: rollups86400     live:    42 344 793        total: 42344793
